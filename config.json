@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "file-io-error-handling",
+      "title": "File I/O and Error Handling",
+      "description": "Read and write text files in Python and handle common file errors with try/except.",
+      "path": "assignments/file-io-error-handling",
+      "dueDate": "2026-05-26",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
